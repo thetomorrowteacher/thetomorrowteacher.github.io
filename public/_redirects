@@ -1,0 +1,30 @@
+# Old Wix addresses -> new pages (301 = permanent, keeps search rankings)
+/aboutus                                /about/                               301
+/copy-of-about-us-1                     /about/approach/                      301
+/copy-of-about-us-2                     /portfolios/                          301
+/e-portfolio                            /portfolios/                          301
+/badges-and-credentials                 /portfolios/badges/                   301
+/video-highlights                       /portfolios/                          301
+/digital-learning-and-leading           /portfolios/                          301
+/digital-learning-and-leading/*         /portfolios/                          301
+/the-innovation-proposal                /portfolios/                          301
+/implementation-outline                 /portfolios/                          301
+/applying-educational-technology        /portfolios/                          301
+/leading-organizational-change          /portfolios/                          301
+/concepts-of-educational-technology     /portfolios/                          301
+/copy-of-concepts-of-educational-techn  /portfolios/                          301
+/creating-siginificant-learning-environments /portfolios/                     301
+/action-research                        /portfolios/                          301
+/prototypeflx                           /prototypes/prototype-flx/            301
+/future-ready-certified-educator-pro    /services/professional-development/   301
+/edtech-consultations-and-solutions     /services/edtech-consultation/        301
+/content-creation-instructional-design  /services/content-instructional-design/ 301
+/events-1                               /events/                              301
+/post/*                                 /blog/                                302
+/blog/*                                 /blog/                                302
+# Short app addresses
+/trellis                                /prototypes/trellis/                  301
+/pflx                                   /prototypes/prototype-flx/            301
+/nexus-studio                           /prototypes/nexus-studio/             301
+/helm                                   /prototypes/helm/                     301
+/morpheus                               /prototypes/morpheus/                 301

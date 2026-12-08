@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom platform development | The Tomorrow Teacher</title>
+<meta name="description" content="We build what Prototype FLX proved out: gamified, AI-adaptive learning systems built around your organisation.">
+<meta property="og:title" content="Custom platform development | The Tomorrow Teacher">
+<meta property="og:description" content="We build what Prototype FLX proved out: gamified, AI-adaptive learning systems built around your organisation.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../../assets/img/tt-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jura:wght@300;400;500;600;700&amp;family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Barlow+Condensed:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../assets/tt.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="stage" aria-hidden="true" data-z="0.71" data-dim="0.3"></canvas>
+<div class="scrim scrim--page" aria-hidden="true"></div>
+<header class="masthead">
+  <a class="wordmark" href="../../index.html"><img src="../../assets/img/tt-mark.png" alt="" width="23" height="23"><b>The Tomorrow Teacher</b></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+  <nav class="mast-nav" id="primary-nav" aria-label="Primary">
+    <a href="../../index.html">Home</a>
+    <a href="../../about/index.html">About us</a>
+    <a href="../../portfolios/index.html">Portfolios</a>
+    <div class="has-sub">
+      <a href="../../prototypes/index.html">Prototype Suite</a>
+      <ul class="submenu">
+        <li><a href="../../prototypes/trellis/index.html">Trellis</a></li>
+        <li><a href="../../prototypes/prototype-flx/index.html">Prototype FLX</a></li>
+        <li><a href="../../prototypes/nexus-studio/index.html">Nexus Studio</a></li>
+        <li><a href="../../prototypes/helm/index.html">Helm</a></li>
+        <li><a href="../../prototypes/morpheus/index.html">MORPHEUS</a></li>
+      </ul>
+    </div>
+    <div class="has-sub">
+      <a href="../index.html">Services</a>
+      <ul class="submenu">
+        <li><a href="../professional-development/index.html">Professional development</a></li>
+        <li><a href="../edtech-consultation/index.html">EdTech consultation and solutions</a></li>
+        <li><a href="../content-instructional-design/index.html">Content creation &amp; instructional design</a></li>
+        <li><a href="index.html" aria-current="page">Custom platform development</a></li>
+      </ul>
+    </div>
+    <a href="../../events/index.html">Events</a>
+    <a href="../../swag/index.html">Swag</a>
+    <a href="../../blog/index.html">Blog</a>
+    <button class="btn-motion" id="motion" type="button" aria-pressed="false">Motion <b>on</b></button>
+  </nav>
+</header>
+<main id="main" class="page">
+<section class="page-hero">
+  <p class="eyebrow">What we actually build</p>
+  <h1>We build what Prototype FLX proved out.</h1>
+  <p class="lede">PFLX started as our own platform. It became the proof that we can design and
+  build a gamified, AI-adaptive learning system from scratch &mdash; skill trees, a real economy,
+  an AI guide, a global network, all of it. We build that same kind of system for you, shaped
+  around your organisation instead of ours.</p>
+</section>
+
+<section class="section">
+  <p class="eyebrow">What it looks like</p>
+  <h2>Not off-the-shelf software. A system built around how your people actually grow.</h2>
+  <div class="grid grid--3">
+    <div class="cell">
+      <h3>Designed around your structure</h3>
+      <p>Your cohorts, your cadence, your goals &mdash; the system is shaped to fit how your
+      organisation already runs, not the other way around.</p>
+    </div>
+    <div class="cell">
+      <h3>AI-adaptive from day one</h3>
+      <p>Every build includes a guide that knows each person's progress and adjusts their path
+      &mdash; the same engine behind Prototype FLX.</p>
+    </div>
+    <div class="cell">
+      <h3>Gamified as much as it should be</h3>
+      <p>From light progress tracking to a full console with an economy, ranks and competition
+      &mdash; you choose the depth.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <p class="eyebrow">Tell us what you need</p>
+  <h2>Answer four questions. See what we&rsquo;d build.</h2>
+  <p class="lede">No commitment, no form to fill out first &mdash; just a quick shape of what a
+  platform for your organisation would actually include.</p>
+
+  <div class="wizard" data-wizard>
+    <div class="wizard-progress"><i class="on"></i><i></i><i></i><i></i></div>
+
+    <div class="wizard-step is-active" data-step="0">
+      <h3>Who is this for?</h3>
+      <p class="hint">Pick the closest fit.</p>
+      <div class="wizard-options" data-group="audience">
+        <button class="wizard-option" data-value="k12" aria-pressed="false"><b>K&ndash;12 school or district</b><small>A cohort of students, one or many classrooms.</small></button>
+        <button class="wizard-option" data-value="highered" aria-pressed="false"><b>Higher ed or training program</b><small>A course, certificate, or bootcamp-style track.</small></button>
+        <button class="wizard-option" data-value="corporate" aria-pressed="false"><b>Corporate L&amp;D</b><small>Onboarding, upskilling, or internal certification.</small></button>
+        <button class="wizard-option" data-value="community" aria-pressed="false"><b>Individual or creator community</b><small>A membership or standalone audience.</small></button>
+      </div>
+    </div>
+
+    <div class="wizard-step" data-step="1">
+      <h3>What&rsquo;s the primary goal?</h3>
+      <p class="hint">What should the platform be built around?</p>
+      <div class="wizard-options" data-group="goal">
+        <button class="wizard-option" data-value="skills" aria-pressed="false"><b>Skill development &amp; portfolios</b><small>Pathways that end in proof of what someone can do.</small></button>
+        <button class="wizard-option" data-value="pdmgmt" aria-pressed="false"><b>Professional development management</b><small>Planning, assigning, and tracking growth on a cadence.</small></button>
+        <button class="wizard-option" data-value="community" aria-pressed="false"><b>Community &amp; competition</b><small>Collaboration and live challenges, not solo modules.</small></button>
+        <button class="wizard-option" data-value="certification" aria-pressed="false"><b>Onboarding &amp; certification</b><small>A gated path that verifies competency.</small></button>
+      </div>
+    </div>
+
+    <div class="wizard-step" data-step="2">
+      <h3>How gamified should it feel?</h3>
+      <p class="hint">Both are real Prototype FLX-grade builds &mdash; this just sets the depth.</p>
+      <div class="wizard-options" data-group="depth">
+        <button class="wizard-option" data-value="light" aria-pressed="false"><b>Light &mdash; badges &amp; progress</b><small>Clear recognition, without a full game economy.</small></button>
+        <button class="wizard-option" data-value="full" aria-pressed="false"><b>Full console &mdash; economy, ranks, arena</b><small>Currency, ranks, and competitive arenas layered in.</small></button>
+      </div>
+    </div>
+
+    <div class="wizard-step" data-step="3">
+      <h3>Do you need any of this?</h3>
+      <p class="hint">Select as many as apply.</p>
+      <div class="wizard-options" data-group="needs" data-multi="true">
+        <button class="wizard-option" data-value="ai" aria-pressed="false"><b>An adaptive AI guide</b><small>Adjusts to each person&rsquo;s progress and gaps.</small></button>
+        <button class="wizard-option" data-value="cohort" aria-pressed="false"><b>Live cohort management</b><small>Tools for hosts and admins to run checkpoints.</small></button>
+        <button class="wizard-option" data-value="integrations" aria-pressed="false"><b>Integrations</b><small>Connects to the tools you already run.</small></button>
+        <button class="wizard-option" data-value="network" aria-pressed="false"><b>A global network layer</b><small>Cross-cohort or cross-organisation community.</small></button>
+      </div>
+    </div>
+
+    <div class="wizard-nav">
+      <button class="cta ghost" data-action="back" disabled type="button">Back</button>
+      <button class="cta warm" data-action="next" type="button">Next</button>
+    </div>
+
+    <div class="wizard-summary" data-summary>
+      <h3>Here&rsquo;s what we&rsquo;d build for you.</h3>
+      <div class="wizard-summary-body" data-summary-body></div>
+      <div class="actions">
+        <a class="cta warm" data-summary-cta href="mailto:info@thetomorrowteacher.org">Talk to us about building this</a>
+        <button class="cta ghost" data-action="restart" type="button">Start over</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <p class="eyebrow">The proof</p>
+  <h2>Prototype FLX is the case study.</h2>
+  <p>Mission Control, the skill-tree pathways, the X-Coin economy, Battle Arena, DarkCampus
+  &mdash; every system in Prototype FLX was designed and built in-house. It is not a demo. It is
+  the platform we run ourselves, which is exactly why we can build the same calibre of system for
+  you.</p>
+  <div class="actions">
+    <a class="cta ghost" href="../../prototypes/prototype-flx/index.html">See Prototype FLX</a>
+    <a class="cta ghost" href="mailto:info@thetomorrowteacher.org?subject=Custom%20platform%20enquiry">Email us directly</a>
+  </div>
+</section>
+
+</main>
+<footer class="sitefooter">
+  <div class="footinner">
+    <div class="footbrand">
+      <a class="wordmark" href="../../index.html"><img src="../../assets/img/tt-mark.png" alt="" width="23" height="23"><b>The Tomorrow Teacher</b></a>
+      <p>Reimagining education as a dynamic, immersive, future-ready learning ecosystem.</p>
+      <form class="signup" data-mailto data-subject="Stay connected">
+        <label class="sr" for="foot-email">Email address</label>
+        <input id="foot-email" type="email" name="email" placeholder="you@school.org" required>
+        <button type="submit">Stay connected</button>
+      </form>
+      <p class="formnote">We will only use this to send occasional updates.</p>
+    </div>
+    <div class="footcol">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="../../about/index.html">About us</a></li>
+        <li><a href="../../about/approach/index.html">Our approach</a></li>
+        <li><a href="../../portfolios/index.html">Research</a></li>
+        <li><a href="../../prototypes/index.html">Prototype Suite</a></li>
+        <li><a href="mailto:info@thetomorrowteacher.org?subject=Careers">Careers</a></li>
+      </ul>
+    </div>
+    <div class="footcol">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="../../blog/index.html">Blog</a></li>
+        <li><a href="../../events/index.html">Events</a></li>
+        <li><a href="../../portfolios/index.html">Case studies</a></li>
+        <li><a href="../../portfolios/index.html">e-Portfolio</a></li>
+      </ul>
+    </div>
+    <div class="footcol">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="mailto:info@thetomorrowteacher.org">Contact us</a></li>
+        <li><a href="mailto:info@thetomorrowteacher.org?subject=Customer%20support">Customer support</a></li>
+        <li><a href="mailto:info@thetomorrowteacher.org?subject=Partnerships">Partnerships</a></li>
+        <li><a href="../index.html">All services</a></li>
+      </ul>
+    </div>
+    <div class="footcol">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://www.facebook.com/tomorrowteacher/" rel="me">Facebook</a></li>
+        <li><a href="https://www.instagram.com/thetomorrowteacher" rel="me">Instagram</a></li>
+        <li><a href="https://twitter.com/TomorrowTeachr" rel="me">X</a></li>
+        <li><a href="https://www.linkedin.com/in/ennis-v-johnson-jr-241b00107/" rel="me">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footbar">
+    <span>The Tomorrow Teacher LLC &copy;<span data-year>2026</span></span>
+    <a href="mailto:info@thetomorrowteacher.org">info@thetomorrowteacher.org</a>
+    <span class="spacer"></span>
+    <a href="../../privacy">Privacy</a>
+    <a href="../../terms">Terms of use</a>
+  </div>
+</footer>
+<script src="../../assets/habitat.js"></script>
+<script src="../../assets/site.js"></script>
+<script src="../../assets/interactive.js"></script>
+</body>
+</html>

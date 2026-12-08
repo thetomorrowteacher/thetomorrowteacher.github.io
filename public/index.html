@@ -1,0 +1,272 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Tomorrow Teacher</title>
+<meta name="description" content="An AI-driven, learner-centered education startup built on design thinking, gamification, entrepreneurship, and instructional design &mdash; home of Prototype FLX.">
+<meta property="og:title" content="The Tomorrow Teacher &mdash; The Future of Education">
+<meta property="og:description" content="AI-driven, learner-centered education built on design thinking, gamification, and entrepreneurship.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/tt-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jura:wght@300;400;500;600;700&amp;family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Barlow+Condensed:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="assets/tt.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip the flight and read the page</a>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="scrim scrim--flight" aria-hidden="true"></div>
+<div id="grain" aria-hidden="true"></div>
+<div class="arrivalmark" id="amark" aria-hidden="true"><img src="assets/img/tt-mark.png" alt=""></div>
+<header class="masthead">
+  <a class="wordmark" href="index.html"><img src="assets/img/tt-mark.png" alt="" width="23" height="23"><b>The Tomorrow Teacher</b></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+  <nav class="mast-nav" id="primary-nav" aria-label="Primary">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="about/index.html">About us</a>
+    <a href="portfolios/index.html">Portfolios</a>
+    <div class="has-sub">
+      <a href="prototypes/index.html">Prototype Suite</a>
+      <ul class="submenu">
+        <li><a href="prototypes/trellis/index.html">Trellis</a></li>
+        <li><a href="prototypes/prototype-flx/index.html">Prototype FLX</a></li>
+        <li><a href="prototypes/nexus-studio/index.html">Nexus Studio</a></li>
+        <li><a href="prototypes/helm/index.html">Helm</a></li>
+        <li><a href="prototypes/morpheus/index.html">MORPHEUS</a></li>
+      </ul>
+    </div>
+    <div class="has-sub">
+      <a href="services/index.html">Services</a>
+      <ul class="submenu">
+        <li><a href="services/professional-development/index.html">Professional development</a></li>
+        <li><a href="services/edtech-consultation/index.html">EdTech consultation and solutions</a></li>
+        <li><a href="services/content-instructional-design/index.html">Content creation &amp; instructional design</a></li>
+        <li><a href="services/custom-platforms/index.html">Custom platform development</a></li>
+      </ul>
+    </div>
+    <a href="events/index.html">Events</a>
+    <a href="swag/index.html">Swag</a>
+    <a href="blog/index.html">Blog</a>
+    <button class="btn-motion" id="motion" type="button" aria-pressed="false">Motion <b>on</b></button>
+  </nav>
+</header>
+<aside class="hud" aria-hidden="true">
+  <p class="hud-sector" id="hud-sector">The Tomorrow Teacher</p>
+  <div class="hud-rail" id="hud-rail"></div>
+  <div class="telemetry">
+    <div><span>Vel</span><b id="t-vel">0</b></div>
+    <div><span>Depth</span><b id="t-depth">0.00</b></div>
+    <div><span>Spin</span><b>0.62</b></div>
+  </div>
+</aside>
+
+<div id="track"></div>
+
+<main id="main">
+  <div class="flightdoc">
+
+  <section class="panel" data-act="0">
+    <p class="heromark"><img src="assets/img/tt-mark.png" alt=""></p>
+    <p class="eyebrow">The Tomorrow Teacher</p>
+    <h1>Join us on a transformative journey.</h1>
+    <p class="lede">Where the future of education is shaped by dynamic, immersive learning
+    ecosystems &mdash; built on AI, design thinking, gamification and entrepreneurship.</p>
+    <p>Everything below is what we stand for and what we build. Scroll to move through it.</p>
+  </section>
+
+  <section class="panel" data-act="1">
+    <p class="eyebrow">Our mission</p>
+    <h2>Our mission.</h2>
+    <blockquote>Empower the educational ecosystem by designing an immersive learning experience that
+    is fully learner-centered and adaptable to tomorrow's disruptive innovations.
+    <cite>The Tomorrow Teacher &mdash; Mission</cite></blockquote>
+  </section>
+
+  <section class="panel" data-act="2">
+    <p class="eyebrow">Our pedagogy</p>
+    <h2>Pedagogy that ages forward.</h2>
+    <p>We harness transformative pedagogies that fuse traditional instruction with forward-thinking
+    methodologies &mdash; including AI-driven discovery &mdash; preparing learners for a dynamic and
+    constantly evolving future.</p>
+    <ul class="chips"><li>Gamification</li><li>Design thinking</li><li>21st-century learning</li><li>Entrepreneurship</li><li>AI-driven learning</li></ul>
+  </section>
+
+  <section class="panel" data-act="3">
+    <p class="eyebrow">Disruptive innovation ready</p>
+    <h2>Built to be rebuilt.</h2>
+    <p>We equip learners with an entrepreneurial mindset to drive change, ready to leverage
+    disruptive technologies and innovation for creative problem-solving in real-world contexts.</p>
+    <ul class="chips"><li>Entrepreneurship</li><li>Prototyping</li><li>Iteration</li></ul>
+  </section>
+
+  <section class="panel" data-act="4">
+    <p class="eyebrow">Learner-centered</p>
+    <h2>Built around the learner.</h2>
+    <p>We prioritise the unique interests and needs of every learner, fostering environments where
+    students take ownership of their learning journey &mdash; grounded in relevance, equity,
+    inclusivity and diversity.</p>
+    <ul class="chips"><li>Personalisation</li><li>Equity</li><li>Inclusion</li><li>Diversity</li></ul>
+  </section>
+
+  <section class="panel" data-act="5">
+    <p class="eyebrow">Our learning framework</p>
+    <h2>The Way of Every Element.</h2>
+    <p>Every element has its own way of moving. So does every learner. Our framework comes from
+    learning music by ear and moves by watching heroes: six pillars, one cycle, running through
+    everything we build.</p>
+    <ul class="chips"><li>Inspire</li><li>Absorb</li><li>Practice</li><li>Perform</li><li>Personalize</li><li>Teach</li></ul>
+    <div class="actions">
+      <a class="cta ghost" href="about/index.html#way-of-every-element">Walk the six pillars</a>
+    </div>
+  </section>
+
+  <section class="panel" data-act="6">
+    <p class="eyebrow">Our flagship platform</p>
+    <h2 class="lockup"><img src="assets/img/flx-word.png" alt="Prototype FLX"></h2>
+    <p class="kicker">The PlayStation of learning.</p>
+    <p>Built for the kids school doesn't fit: the ones who learn by watching, doing and competing.
+    Players earn X-Coin for real work on real internship projects, climb ranks, collect badges, and
+    walk away with a portfolio that proves what they can do.</p>
+    <div class="actions">
+      <a class="cta warm" href="https://www.prototypeflx.com" target="_blank" rel="noopener">Enter Prototype FLX</a>
+      <a class="cta ghost" href="prototypes/prototype-flx/index.html">Learn more</a>
+    </div>
+  </section>
+
+  <section class="panel" data-act="7">
+    <p class="eyebrow">The Prototype Suite</p>
+    <h2>Built for tomorrow&rsquo;s classroom.</h2>
+    <div class="rows">
+      <a class="row" href="prototypes/trellis/index.html"><span class="num">TRL</span>
+        <span><b>Trellis</b><small>Curriculum and professional development management.</small></span>
+        <span class="arw">&rarr;</span></a>
+      <a class="row" href="prototypes/prototype-flx/index.html"><span class="num">FLX</span>
+        <span><b>Prototype FLX</b><small>Gamified learning platform and Global Digital Internship.</small></span>
+        <span class="arw">&rarr;</span></a>
+      <a class="row" href="prototypes/nexus-studio/index.html"><span class="num">NXS</span>
+        <span><b>Nexus Studio</b><small>A digital media production studio for students.</small></span>
+        <span class="arw">&rarr;</span></a>
+      <a class="row" href="prototypes/helm/index.html"><span class="num">HLM</span>
+        <span><b>Helm</b><small>A learning console for running a class live.</small></span>
+        <span class="arw">&rarr;</span></a>
+      <a class="row" href="prototypes/morpheus/index.html"><span class="num">MPH</span>
+        <span><b>MORPHEUS</b><small>A second brain for the educator&rsquo;s week.</small></span>
+        <span class="arw">&rarr;</span></a>
+    </div>
+    <div class="actions">
+      <a class="cta warm" href="prototypes/index.html">See the Prototype Suite</a>
+    </div>
+  </section>
+
+  <section class="panel" data-act="8">
+    <p class="eyebrow">Where to start</p>
+    <h2>Four ways to work with us.</h2>
+    <div class="rows">
+      <a class="row" href="services/professional-development/index.html"><span class="num">01</span>
+        <span><b>Professional development</b><small>Future-ready certification for educators.</small></span>
+        <span class="arw">&rarr;</span></a>
+      <a class="row" href="services/edtech-consultation/index.html"><span class="num">02</span>
+        <span><b>EdTech consultation</b><small>Tools chosen for the pedagogy first.</small></span>
+        <span class="arw">&rarr;</span></a>
+      <a class="row" href="services/content-instructional-design/index.html"><span class="num">03</span>
+        <span><b>Content &amp; instructional design</b><small>Courses built to be learned from.</small></span>
+        <span class="arw">&rarr;</span></a>
+      <a class="row" href="services/custom-platforms/index.html"><span class="num">04</span>
+        <span><b>Custom platform development</b><small>We build gamified, AI-adaptive systems for your organisation.</small></span>
+        <span class="arw">&rarr;</span></a>
+    </div>
+  </section>
+
+  <section class="panel" data-act="9">
+    <p class="eyebrow">Get in touch</p>
+    <h2>Tomorrow isn't a date. It's a design brief.</h2>
+    <p>Bring us a classroom, a campus or a whole district, and we'll draw the habitat around your
+    learners.</p>
+    <div class="actions">
+      <a class="cta" href="services/index.html">Explore the services</a>
+      <a class="cta ghost" href="blog/index.html">Read the blog</a>
+    </div>
+  </section>
+
+  </div>
+</main>
+
+<p class="scrollcue" id="cue"><i></i> Scroll to begin</p>
+
+<nav class="flightfoot" id="flightfoot" aria-label="Secondary">
+  <span>The Tomorrow Teacher</span>
+  <a href="about/index.html">About us</a>
+  <a href="portfolios/index.html">Portfolios</a>
+  <a href="prototypes/index.html">Prototype Suite</a>
+  <a href="events/index.html">Events</a>
+  <a href="swag/index.html">Swag</a>
+  <a href="blog/index.html">Blog</a>
+</nav>
+<footer class="sitefooter">
+  <div class="footinner">
+    <div class="footbrand">
+      <a class="wordmark" href="index.html"><img src="assets/img/tt-mark.png" alt="" width="23" height="23"><b>The Tomorrow Teacher</b></a>
+      <p>Reimagining education as a dynamic, immersive, future-ready learning ecosystem.</p>
+      <form class="signup" data-mailto data-subject="Stay connected">
+        <label class="sr" for="foot-email">Email address</label>
+        <input id="foot-email" type="email" name="email" placeholder="you@school.org" required>
+        <button type="submit">Stay connected</button>
+      </form>
+      <p class="formnote">We will only use this to send occasional updates.</p>
+    </div>
+    <div class="footcol">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about/index.html">About us</a></li>
+        <li><a href="about/approach/index.html">Our approach</a></li>
+        <li><a href="portfolios/index.html">Research</a></li>
+        <li><a href="prototypes/index.html">Prototype Suite</a></li>
+        <li><a href="mailto:info@thetomorrowteacher.org?subject=Careers">Careers</a></li>
+      </ul>
+    </div>
+    <div class="footcol">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="blog/index.html">Blog</a></li>
+        <li><a href="events/index.html">Events</a></li>
+        <li><a href="portfolios/index.html">Case studies</a></li>
+        <li><a href="portfolios/index.html">e-Portfolio</a></li>
+      </ul>
+    </div>
+    <div class="footcol">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="mailto:info@thetomorrowteacher.org">Contact us</a></li>
+        <li><a href="mailto:info@thetomorrowteacher.org?subject=Customer%20support">Customer support</a></li>
+        <li><a href="mailto:info@thetomorrowteacher.org?subject=Partnerships">Partnerships</a></li>
+        <li><a href="services/index.html">All services</a></li>
+      </ul>
+    </div>
+    <div class="footcol">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://www.facebook.com/tomorrowteacher/" rel="me">Facebook</a></li>
+        <li><a href="https://www.instagram.com/thetomorrowteacher" rel="me">Instagram</a></li>
+        <li><a href="https://twitter.com/TomorrowTeachr" rel="me">X</a></li>
+        <li><a href="https://www.linkedin.com/in/ennis-v-johnson-jr-241b00107/" rel="me">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footbar">
+    <span>The Tomorrow Teacher LLC &copy;<span data-year>2026</span></span>
+    <a href="mailto:info@thetomorrowteacher.org">info@thetomorrowteacher.org</a>
+    <span class="spacer"></span>
+    <a href="privacy">Privacy</a>
+    <a href="terms">Terms of use</a>
+  </div>
+</footer>
+<script src="assets/habitat.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/interactive.js"></script>
+</body>
+</html>
+
+</body></html>

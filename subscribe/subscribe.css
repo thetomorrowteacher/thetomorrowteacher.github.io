@@ -1,0 +1,37 @@
+/* Subscribe page: plan cards on the site's grid, period switch, buy dialog. Uses tokens from assets/tt.css. */
+.sub-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin:0 0 18px}
+.sub-head h2{margin:0}
+.period[hidden]{display:none}
+.period{display:inline-flex;border:1px solid var(--rule);background:rgba(6,8,18,.7)}
+.period button{font-family:var(--f-hud);text-transform:uppercase;letter-spacing:.16em;font-size:12px;
+  background:transparent;color:var(--dim);border:0;padding:.75em 1.2em;cursor:pointer}
+.period button span{color:var(--amber);letter-spacing:.1em;margin-left:.4em}
+.period button[aria-checked="true"]{background:var(--cyan);color:#03040A}
+.period button[aria-checked="true"] span{color:#03040A}
+.period button:focus-visible{outline:2px solid var(--paper);outline-offset:2px}
+.plans .cell{gap:14px;min-height:100%}
+.plan.hot{background:rgba(12,174,207,.08);box-shadow:inset 0 2px 0 var(--cyan)}
+.plan .tag{font-family:var(--f-hud);text-transform:uppercase;letter-spacing:.18em;font-size:11px;color:var(--cyan)}
+.plan h3{font-family:var(--f-display);font-weight:500;font-size:clamp(22px,2vw,28px);margin:0;color:var(--paper)}
+.plan .line{color:var(--dim)}
+.plan .price{font-family:var(--f-display);font-size:clamp(28px,2.6vw,38px);color:var(--paper);margin:4px 0 0;font-variant-numeric:tabular-nums}
+.plan .price small{font-family:var(--f-body);font-size:14px;color:var(--dim);margin-left:.3em}
+.plan .soon{font-family:var(--f-hud);text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:var(--amber)}
+.plan ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}
+.plan li{position:relative;padding-left:20px;font-size:15px;color:#C3CBEC}
+.plan li::before{content:'';position:absolute;left:0;top:.62em;width:9px;height:1px;background:var(--cyan)}
+.plan .cta{margin-top:auto;text-align:center}
+.sub-note{min-height:1.4em;color:var(--amber);font-family:var(--f-hud);letter-spacing:.08em;margin:0 0 12px}
+.sub-fine{color:var(--faint);font-size:13.5px;margin:14px 0 0}
+.sub-dlg{border:1px solid var(--rule-hot);background:rgba(8,10,22,.96);color:var(--paper);padding:0;
+  width:min(520px,calc(100% - 32px))}
+.sub-dlg::backdrop{background:rgba(2,3,8,.72);backdrop-filter:blur(4px)}
+.sub-form{display:grid;gap:10px;padding:clamp(22px,4vw,34px)}
+.sub-form h2{font-size:clamp(22px,2.4vw,30px);margin:0 0 6px}
+.sub-form label{font-family:var(--f-hud);text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:var(--dim)}
+.sub-form input{font:inherit;font-size:16px;padding:.8em .9em;background:rgba(4,5,13,.9);color:var(--paper);border:1px solid var(--rule)}
+.sub-form input:focus-visible{outline:2px solid var(--cyan);outline-offset:1px;border-color:var(--cyan)}
+.sub-err{min-height:1.3em;color:#FF9C8A;margin:0;font-size:14px}
+.welcome{border:1px solid var(--rule-hot);background:rgba(12,174,207,.08);padding:clamp(20px,3vw,30px);margin:0 0 24px}
+.welcome .pin{font-family:var(--f-display);font-size:clamp(34px,4vw,48px);letter-spacing:.3em;color:var(--amber);margin:6px 0}
+@media (prefers-reduced-motion:reduce){.period button,.plan .cta{transition:none}}

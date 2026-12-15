@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Implementation Strategy for the development of The Tomorrow Teacher Curriculum | The Tomorrow Teacher</title>
+<meta name="description" content="In various articles, we have toughed on many different facets of our initiative. We have set the tone for our why, our passion, our...">
+<meta property="og:title" content="Implementation Strategy for the development of The Tomorrow Teacher Curriculum | The Tomorrow Teacher">
+<meta property="og:description" content="In various articles, we have toughed on many different facets of our initiative. We have set the tone for our why, our passion, our...">
+<meta property="og:type" content="article">
+<link rel="icon" href="../../assets/img/tt-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jura:wght@300;400;500;600;700&amp;family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;family=Barlow+Condensed:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../assets/tt.css">
+<style>
+.prose{max-width:72ch}
+.prose p,.prose li{font-size:clamp(16px,1.15vw,19px);line-height:1.7;color:#C9D1EE}
+.prose h2,.prose h3,.prose h4{margin:1.6em 0 .5em}
+.prose img{display:block;max-width:100%;height:auto;margin:28px 0;border-radius:10px;border:1px solid var(--rule)}
+.prose .embed{position:relative;aspect-ratio:16/9;margin:28px 0;border-radius:10px;overflow:hidden;border:1px solid var(--rule)}
+.prose .embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.prose .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.prose .gallery img{margin:0}
+.prose a{color:#7fd3ff}
+.post-hero h1{font-size:clamp(30px,3.6vw,54px);max-width:26ch}
+.postnav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="stage" aria-hidden="true" data-z="0.36" data-dim="0.34"></canvas>
+<div class="scrim scrim--page" aria-hidden="true"></div>
+<header class="masthead">
+  <a class="wordmark" href="../../index.html"><img src="../../assets/img/tt-mark.png" alt="" width="23" height="23"><b>The Tomorrow Teacher</b></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+  <nav class="mast-nav" id="primary-nav" aria-label="Primary">
+    <a href="../../index.html">Home</a>
+    <a href="../../about/index.html">About us</a>
+    <a href="../../portfolios/index.html">Portfolios</a>
+    <div class="has-sub">
+      <a href="../../prototypes/index.html">Prototype Suite</a>
+      <ul class="submenu">
+        <li><a href="../../prototypes/trellis/index.html">Trellis</a></li>
+        <li><a href="../../prototypes/prototype-flx/index.html">Prototype FLX</a></li>
+        <li><a href="../../prototypes/nexus-studio/index.html">Nexus Studio</a></li>
+        <li><a href="../../prototypes/helm/index.html">Helm</a></li>
+        <li><a href="../../prototypes/morpheus/index.html">MORPHEUS</a></li>
+      </ul>
+    </div>
+    <div class="has-sub">
+      <a href="../../services/index.html">Services</a>
+      <ul class="submenu">
+        <li><a href="../../services/professional-development/index.html">Professional development</a></li>
+        <li><a href="../../services/edtech-consultation/index.html">EdTech consultation and solutions</a></li>
+        <li><a href="../../services/content-instructional-design/index.html">Content creation &amp; instructional design</a></li>
+        <li><a href="../../services/custom-platforms/index.html">Custom platform development</a></li>
+      </ul>
+    </div>
+    <a href="../../events/index.html">Events</a>
+    <a href="../../swag/index.html">Swag</a>
+    <a href="../../blog/index.html" aria-current="page">Blog</a>
+    <button class="btn-motion" id="motion" type="button" aria-pressed="false">Motion <b>on</b></button>
+  </nav>
+</header>
+<main id="main" class="page">
+<section class="page-hero post-hero">
+  <p class="eyebrow"><a href="../index.html">Blog</a> &middot; May 2, 2021 &middot; 2 min read</p>
+  <h1>Implementation Strategy for the development of The Tomorrow Teacher Curriculum</h1>
+  <p class="lede">Ennis Johnson Jr.</p>
+</section>
+<section class="section">
+<article class="prose">
+
+<p>In various articles, we have toughed on many different facets of our initiative. We have set the tone for <a href="https://www.thetomorrowteacher.org/post/our-why"><b>our why</b></a>, our passion, our commitment to bringing a new wave of learning to the world. We have strived to make you aware of each step in our process as we want our viewers to get involved and be come apart of our goals. We disclosed our <a href="https://www.thetomorrowteacher.org/digital-learning-and-leading"><b>implementation plan</b></a> which brought you an overview of some of the beginning ideas and concepts behind our initiative. We want to jump on the wave of the future when it comes to education as this is our passion. </p>
+
+<p>As we continue to develop the initiative, it has become abundantly clear that what we really want is to create a curriculum that could be used worldwide to offer this new innovative teaching practice to all. This program, <a href="https://degree.lamar.edu/programs/master-of-education-in-digital-learning-and-leading/"><b>Digital Leading and Learning</b></a> that I am currently in, has truly helped  the vision become more of a reality everyday. </p>
+
+<p>This article will continue the process as we begin to focus on an Implementation Strategy using the 4 Disciplines of Execution. This strategy will be shared amongst a team of talented specialist in 8 content areas creating reliable partnerships which shares the same vision, drive, and passion. This group of individuals was recently targeted and recruited using our <a href="https://www.thetomorrowteacher.org/post/influencer-strategy-for-enhancing-learning-through-the-tomorrow-teacher-s-future-ready-initiative"><b>influencer strategic plan</b></a>.</p>
+
+<p><b>Our main goal or WIG (Wildly Important Goal) is as follows:</b></p>
+<p><i>Our goal is to further develop our </i><a href="https://www.thetomorrowteacher.org/post/building-a-bridge-between-learning-and-play-is-the-future-of-education"><i><b>blended learning model</b></i></a><i> from a single classroom concept to a full (Grade 1-8) curriculum that would be ready for distribution by January 2024.</i></p>
+
+<p><i>Check out our </i><a href="https://www.thetomorrowteacher.org/implementation-outline"><i><b>Implementation Outline</b></i></a><i> for details on our more current outline!</i></p>
+
+<p><b>Lead measures would include the following: </b></p>
+<ul><li>Consolidate and adapt standards into 4 overarching teaching strands for each content area (Grades 1-8).</li><li>Map interdisciplinary skills to make essential connections across contents .</li><li>Create and specify traditional (such as MAP testing) and authentic assessments that measure common core standards.</li><li>Determine specific materials, resources, and platforms.</li><li>Create YAG, course mapping, scope and sequence, etc.</li></ul>
+
+<p><b>Scoreboard</b></p>
+<p>Below, you will find a scoreboard or tracker we will use to track our progress on various lead measures including: Standard Consolidation and Adaption and Interdisciplinary Content Mapping.</p>
+<img src="../../assets/img/blog/6a66fd_294b8eb2bbe84f38b8c8d336091665a6_mv2.jpg" alt="" loading="lazy">
+<img src="../../assets/img/blog/6a66fd_b27b5d66ad3749b2bee5723ddc20ecfa_mv2.jpg" alt="" loading="lazy">
+<p>As you can see here, our top priority is to create an intuitive and highly effective learning system in which is highly communicable. Students will began to make connections that they've never thought of before as will the educators.  This process will lay the foundation of what we believe in order to get from where we currently are to where we want to be. </p>
+
+<p>Our team will meet bi-weekly to discuss our progress on this goal. We are currently in the process of seeking more team members that fit the mold of what we are looking for in an educator. Our current model is still in the beta stage but we are gradually ironing out the kinks and creating a more intuitive and innovative system everyday. We love to learn and grow with our learners. We plan to continue this pattern for years to come!</p>
+
+
+<img src="../../assets/img/blog/6a66fd_0c37f31136af498ab08c11145c2ffefc_mv2.jpg" alt="" loading="lazy">
+
+</article>
+</section>
+<section class="section">
+<nav class="postnav" aria-label="More posts"><a class="btn" href="../self-differentiated-leadership-crucial-conversations/index.html">&larr; Newer</a><a class="btn" href="../index.html">All posts</a><a class="btn" href="../professional-learning-networks/index.html">Older &rarr;</a></nav>
+</section>
+</main>
+<footer class="sitefooter">
+  <div class="footinner">
+    <div class="footbrand">
+      <a class="wordmark" href="../../index.html"><img src="../../assets/img/tt-mark.png" alt="" width="23" height="23"><b>The Tomorrow Teacher</b></a>
+      <p>Reimagining education as a dynamic, immersive, future-ready learning ecosystem.</p>
+      <form class="signup" data-mailto data-subject="Stay connected">
+        <label class="sr" for="foot-email">Email address</label>
+        <input id="foot-email" type="email" name="email" placeholder="you@school.org" required>
+        <button type="submit">Stay connected</button>
+      </form>
+      <p class="formnote">We will only use this to send occasional updates.</p>
+    </div>
+    <div class="footcol">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="../../about/index.html">About us</a></li>
+        <li><a href="../../about/approach/index.html">Our approach</a></li>
+        <li><a href="../../portfolios/index.html">Research</a></li>
+        <li><a href="../../prototypes/index.html">Prototype Suite</a></li>
+        <li><a href="mailto:info@thetomorrowteacher.org?subject=Careers">Careers</a></li>
+      </ul>
+    </div>
+    <div class="footcol">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="../../blog/index.html">Blog</a></li>
+        <li><a href="../../events/index.html">Events</a></li>
+        <li><a href="../../portfolios/index.html">Case studies</a></li>
+        <li><a href="../../portfolios/index.html">e-Portfolio</a></li>
+      </ul>
+    </div>
+    <div class="footcol">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="mailto:info@thetomorrowteacher.org">Contact us</a></li>
+        <li><a href="mailto:info@thetomorrowteacher.org?subject=Customer%20support">Customer support</a></li>
+        <li><a href="mailto:info@thetomorrowteacher.org?subject=Partnerships">Partnerships</a></li>
+        <li><a href="../../services/index.html">All services</a></li>
+      </ul>
+    </div>
+    <div class="footcol">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://www.facebook.com/tomorrowteacher/" rel="me">Facebook</a></li>
+        <li><a href="https://www.instagram.com/thetomorrowteacher" rel="me">Instagram</a></li>
+        <li><a href="https://twitter.com/TomorrowTeachr" rel="me">X</a></li>
+        <li><a href="https://www.linkedin.com/in/ennis-v-johnson-jr-241b00107/" rel="me">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footbar">
+    <span>The Tomorrow Teacher LLC &copy;<span data-year>2026</span></span>
+    <a href="mailto:info@thetomorrowteacher.org">info@thetomorrowteacher.org</a>
+    <span class="spacer"></span>
+    <a href="../../privacy/index.html">Privacy</a>
+    <a href="../../terms/index.html">Terms of use</a>
+    <a href="../../product-privacy/index.html">Product privacy</a>
+    <a href="../../coppa/index.html">COPPA notice</a>
+  </div>
+</footer>
+<script src="../../assets/habitat.js"></script>
+<script src="../../assets/site.js"></script>
+<script src="../../assets/guide.js"></script>
+<script src="../../assets/interactive.js"></script>
+</body>
+</html>

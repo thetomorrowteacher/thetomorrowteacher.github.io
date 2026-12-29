@@ -11,7 +11,7 @@
     home: "Welcome to The Tomorrow Teacher. I'll be your guide. This is where the future of education is shaped by dynamic, immersive learning. Scroll to explore our mission, our approach, and the Prototype Suite: apps built for tomorrow's classroom. Use the menu at any time, and I'll meet you on every page.",
     about: "This is our team: future-ready educators and builders, led by founder Ennis V. Johnson Junior. Every element has its own way of moving. So does every learner.",
     portfolios: "Welcome to the portfolios. Here is the work itself: the learning journey, the innovation plan, and the credentials behind it.",
-    suite: "You've entered the Prototype Suite. Five apps, all in beta, built for schools, educators and students: Trellis, Prototype FLX, Nexus Studio, Helm, and MORPHEUS. Select any app to see it up close, or sign in to the suite to launch them.",
+    suite: "You've entered the Prototype Suite. Five apps, arriving January 11, 2027, built for schools, educators and students: Trellis, Prototype FLX, Nexus Studio, Helm, and MORPHEUS. Select any app to see it up close, or sign in to the suite to launch them.",
     trellis: "Trellis. Curriculum and professional development, managed in one place. Talk or type through a course, and Trellis builds the units, rubrics and assessment map from verified standards.",
     pflx: "Prototype FLX. Learn like a video game. A gamified learning platform, and the Global Digital Internship.",
     nexus: "Nexus Studio. A digital media production studio for students: video, sound, art, design and 3D games, from entry level to advanced, all in one app.",

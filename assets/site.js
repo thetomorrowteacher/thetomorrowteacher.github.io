@@ -11,6 +11,26 @@ var still = stored ? (stored === 'off') : prefersStill;
 
 var habitat = null, isFlight = false;
 
+/* ---------- visit counter: no cookies, no names, nothing kept on the visitor's device ----------
+   Sends the page address, the site the visitor came from, and the link's own tag
+   (?s=ig-one-sign-in, or utm_source and utm_content). Totals show in Morpheus, under Site traffic. */
+(function(){
+  try{
+    if (!/(^|\.)thetomorrowteacher\.org$/.test(location.hostname)) return;
+    var count = function(){
+      var q = new URLSearchParams(location.search), from = '';
+      try { from = document.referrer ? new URL(document.referrer).hostname : ''; } catch(e){}
+      fetch('https://hyxiagexyptzvetqjmnj.supabase.co/functions/v1/site-visits', {
+        method: 'POST', mode: 'no-cors', credentials: 'omit', referrerPolicy: 'origin', keepalive: true,
+        body: JSON.stringify({ p: location.pathname, r: from, s: q.get('s') || '', us: q.get('utm_source') || '',
+          uc: q.get('utm_content') || q.get('utm_campaign') || '', b: navigator.webdriver ? 1 : 0 })
+      }).catch(function(){});
+    };
+    if (document.prerendering) document.addEventListener('prerenderingchange', count, {once:true});
+    else count();
+  }catch(e){}
+})();
+
 /* ---------- mobile navigation ---------- */
 var navBtn = document.querySelector('.navtoggle');
 var nav = document.querySelector('.mast-nav');

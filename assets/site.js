@@ -12,19 +12,29 @@ var still = stored ? (stored === 'off') : prefersStill;
 var habitat = null, isFlight = false;
 
 /* ---------- visit counter: no cookies, no names, nothing kept on the visitor's device ----------
-   Sends the page address, the site the visitor came from, and the link's own tag
-   (?s=ig-one-sign-in, or utm_source and utm_content). Totals show in Morpheus, under Site traffic. */
+   Sends the page address, the site the visitor came from, the country (Cloudflare's own two letters for
+   this visit) and the link's tag (?s=ig-one-sign-in, or utm_source and utm_content).
+   Totals show in Morpheus, under Site traffic. */
 (function(){
   try{
     if (!/(^|\.)thetomorrowteacher\.org$/.test(location.hostname)) return;
-    var count = function(){
-      var q = new URLSearchParams(location.search), from = '';
-      try { from = document.referrer ? new URL(document.referrer).hostname : ''; } catch(e){}
+    var q = new URLSearchParams(location.search), from = '', sent = false;
+    try { from = document.referrer ? new URL(document.referrer).hostname : ''; } catch(e){}
+    var send = function(country){
+      if (sent) return;
+      sent = true;
       fetch('https://hyxiagexyptzvetqjmnj.supabase.co/functions/v1/site-visits', {
         method: 'POST', mode: 'no-cors', credentials: 'omit', referrerPolicy: 'origin', keepalive: true,
-        body: JSON.stringify({ p: location.pathname, r: from, s: q.get('s') || '', us: q.get('utm_source') || '',
+        body: JSON.stringify({ p: location.pathname, r: from, c: country || '', s: q.get('s') || '', us: q.get('utm_source') || '',
           uc: q.get('utm_content') || q.get('utm_campaign') || '', b: navigator.webdriver ? 1 : 0 })
       }).catch(function(){});
+    };
+    var count = function(){
+      fetch('/cdn-cgi/trace').then(function(r){ return r.text(); })
+        .then(function(t){ send((/^loc=([A-Z]{2})$/m.exec(t) || [])[1]); })
+        .catch(function(){ send(''); });
+      setTimeout(function(){ send(''); }, 1500);
+      window.addEventListener('pagehide', function(){ send(''); }, {once:true});
     };
     if (document.prerendering) document.addEventListener('prerenderingchange', count, {once:true});
     else count();
